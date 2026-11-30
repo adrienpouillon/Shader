@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Circulate Optional Tornado AntiHour Ice Plane repete
+  m_Shader: {fileID: -6465566751694194690, guid: 1447a8e3403712c48ba646807dfd5bbc, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Texture2D:
+        m_Texture: {fileID: 2800000, guid: c963b9d5fcb96b842a4a9bdf36b7661f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DEffect:
+        m_Texture: {fileID: 2800000, guid: 6121279e97e631442855afb8cc6f7aa4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaArea: 8
+    - _AmplitudeSinTurn: 0
+    - _AmplitudeTurn: 0
+    - _AngleInHour: 0
+    - _AngleInMinute: 0
+    - _CurveArea: 0.3
+    - _CurvePower: 1
+    - _DrawAngleAntiHour: 1
+    - _DrawAngleHour: 0
+    - _Float_1: 0
+    - _FrequencyCosTurn: 0
+    - _FrequencySinTurn: 1
+    - _FrequencyTurn: 2
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Rotate: 114.3
+    - _RotateAngle: 0
+    - _ScaleTimeAngle: 40
+    - _SmothnessTurn: 0
+    - _SpeedTurn: 2
+    - _Transparency: 1
+    - _TransparencyBackground: 0
+    - _TransparencyTexture: 1
+    m_Colors:
+    - _AlphaAntiBorder: {r: 0.5, g: 0.5, b: 1, a: 0}
+    - _AlphaAntiBorderReducer: {r: 0.1, g: 0.1, b: 27, a: 0}
+    - _AlphaArea: {r: 0, g: 0, b: 9.4, a: 0}
+    - _AlphaBorder: {r: 0, g: 0, b: 23, a: 0}
+    - _AlphaBorderExterne: {r: 0, g: 0, b: 5.46, a: 0}
+    - _AlphaBorderInterior: {r: 0, g: 0, b: 6.29, a: 0}
+    - _AlphaBorderInteriorReducer: {r: 0, g: 0, b: 0.1, a: 0}
+    - _AlphaExteriorArea: {r: 0.5, g: 0.5, b: 50, a: 0}
+    - _AlphaIntencity: {r: 1, g: 1, b: 1230000, a: 0}
+    - _AlphaIntencityBGR: {r: 2000, g: 20, b: 20000, a: 0}
+    - _AlphaInteriorArea: {r: 0.5, g: 0.5, b: 0.5, a: 0}
+    - _AlphaSmooth: {r: 0.001, g: 0.001, b: 0.001, a: 0}
+    - _AmplitudeTurn: {r: 0, g: 0, b: 0, a: 0}
+    - _AxisToCurve: {r: 0, g: -1, b: 0, a: 0}
+    - _AxisToMove: {r: 0, g: -16, b: 0, a: 0}
+    - _AxisToRotate: {r: 0, g: 0, b: 1, a: 0}
+    - _Center: {r: 0, g: 0, b: 0, a: 0}
+    - _CenterPos: {r: 0.5, g: 0.5, b: 0, a: 0}
+    - _CenterRotate: {r: 0.5, g: 0.5, b: 0, a: 0}
+    - _ColorTexture: {r: 10, g: 10, b: 10, a: 0}
+    - _CurveScale: {r: 0, g: 22, b: 0, a: 0}
+    - _FrequencyTurn: {r: 1, g: 1, b: 0, a: 0}
+    - _OffsetMesh: {r: 0, g: -10.5, b: 0, a: 0}
+    - _OffsetMove: {r: 0, g: 0, b: 0, a: 0}
+    - _PosEffect: {r: 0, g: 0, b: 0, a: 0}
+    - _RadiusRotation: {r: 0, g: -0.4, b: 0, a: 0}
+    - _Scale: {r: 8, g: 16, b: 0, a: 0}
+    - _ScaleEffect: {r: 2, g: 2, b: 0, a: 0}
+    - _ScaleTexture: {r: 8, g: 4, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &7644378140051734675
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
